@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="index.js" defer></script>
+
+  <title>Portfolio | Matteus Santana</title>
+</head>
+
+<body>
+
+  <!-- NAVBAR PREMIUM -->
+  <header class="header">
+    <nav class="nav container">
+      <!-- Logo -->
+      <a href="#inicio" class="logo">Matteus<span>.</span></a>
+
+      <!-- Links com âncoras -->
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-link active">Início</a></li>
+        <li><a href="#sobre-mim" class="nav-link">Sobre</a></li>
+        <li><a href="#projetos" class="nav-link">Projetos</a></li>
+        <li><a href="#contatos" class="nav-link">Contatos</a></li>
+
+        <!-- Indicador animado -->
+        <span class="nav-indicator"></span>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO / INÍCIO -->
+  <main id="inicio" class="hero container">
+    <div class="hero-left">
+      <div class="perfil">
+        <img src="img/Fotos eu.png" alt="Foto do Matteus Santana">
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <p class="tag">Full Stack Developer</p>
+      <h1 class="title">Matteus Santana</h1>
+
+      <p class="subtitle">
+        Sou desenvolvedor Full Stack focado em criar aplicações completas, modernas e escaláveis.
+        Front-end limpo, back-end sólido e integrações eficientes.
+      </p>
+
+      <!-- Botões com âncoras -->
+      <div class="hero-buttons">
+        <a class="btn primary" href="#projetos">Ver projeto</a>
+        <a class="btn ghost" href="#contatos">Fale comigo</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- SOBRE -->
+  <section id="sobre-mim" class="section container">
+    <h2 class="section-title">Sobre mim</h2>
+
+    <div class="card sobre-mim">
+      <p>
+        Sou desenvolvedor Full Stack focado em criar aplicações completas, do front-end ao back-end.
+        Gosto de construir soluções bem estruturadas, com código limpo, boa experiência do usuário
+        e integração eficiente com APIs e banco de dados. Estou sempre buscando evoluir e aplicar
+        meus conhecimentos em projetos reais.
+      </p>
+
+      <div class="skills">
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">SQL</span>
+        <span class="pill">APIs</span>
+      </div>
+
+      <div style="margin-top: 22px;">
+        <a href="#inicio" class="btn ghost small">Voltar ao início</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS (APENAS 1) -->
+  <section id="projetos" class="section container">
+    <h2 class="section-title">Projeto</h2>
+
+    <div class="projects-grid single-project">
+
+      <!-- Projeto 01 - DantesBell -->
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="img/dantesbell-capa (2).png" alt="Capa do projeto DantesBell">
+        </div>
+
+        <h3>DantesBell</h3>
+        <p>
+          Projeto publicado no GitHub Pages. Clique para acessar e ver o site funcionando.
+        </p>
+
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://matteus-santana.github.io/DantesBell/DantesBell/index.html"
+             target="_blank"
+             class="btn small">
+            Ver DantesBell
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <div style="margin-top: 22px; text-align: center;">
+      <a href="#inicio" class="btn ghost small">Voltar ao início</a>
+    </div>
+  </section>
+
+  <!-- CONTATOS -->
+  <section id="contatos" class="section container">
+    <h2 class="section-title">Contatos</h2>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:matteussantanacl@gmail.com@gmail.com">
+        <h3>Email</h3>
+        <p>matteussantanacl@gmail.com</p>
+      </a>
+
+      <a class="contact-card" href="#" target="_blank">
+        <h3>LinkedIn</h3>
+        <p>www.linkedin.com/in/matteussantanadev</p>
+      </a>
+
+      <a class="contact-card" href="#" target="_blank">
+        <h3>GitHub</h3>
+        <p>matteussantanadev</p>
+      </a>
+    </div>
+
+    <div style="margin-top: 22px; text-align: center;">
+      <a href="#inicio" class="btn ghost small">Voltar ao início</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Matteus Santana — Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
